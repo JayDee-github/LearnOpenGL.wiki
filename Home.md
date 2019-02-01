@@ -1,1 +1,5 @@
-Wiki for VS project descriptions.
+# LearnOpenGL exercises
+The pages on this wiki describe projects implemented in the repo's solution.
+
+* **Getting started**
+  * [Shaders](https://github.com/JayDee-github/LearnOpenGL/wiki/shaders)

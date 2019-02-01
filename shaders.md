@@ -22,5 +22,5 @@ A multi-color-star shape is rendered to the screen.
 ## Interfacing with the implementation
 
 ### Exiting
-Press the **ESC** key to exit the implementation
+Press the **ESC** key to exit the implementation.
 
