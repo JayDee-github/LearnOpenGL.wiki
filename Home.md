@@ -14,5 +14,6 @@ The pages on this wiki describe the projects implemented in the repo's solution.
   * [Model loading](https://github.com/JayDee-github/LearnOpenGL/wiki/model_loading)
 
 * **Advanced OpenGL**
-  * [Stencils and Blending](https://github.com/JayDee-github/LearnOpenGL/wiki/stencil_and_blending)
+  * [Stencils and blending](https://github.com/JayDee-github/LearnOpenGL/wiki/stencil_and_blending)
   * [Post processing](https://github.com/JayDee-github/LearnOpenGL/wiki/post_processing)
+  * [Cubemaps and reflections](https://github.com/JayDee-github/LearnOpenGL/wiki/cubemaps_and_reflections)

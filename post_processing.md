@@ -1,5 +1,5 @@
 # Framebuffers and Post-processing
-This implementation applies post-processing techniqes.
+This implementation applies post-processing techniques.
 
 The scene is first rendered to a framebuffer as a screen-sized texture. The texture is edited with a variety of post-processing algorithms then rendered on a screen-sized quad.
 
