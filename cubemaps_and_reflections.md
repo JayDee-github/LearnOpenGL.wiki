@@ -64,5 +64,5 @@ illuminates from the front while an equally intense blue light illuminates from 
 
 * **7** _Lake cubemap_: a cubemap is loaded depicting a lake environment.
 
-    ![Lake front](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/cubemaps_and_reflections/lake_front.jpg)
-    ![Lake back](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/cubemaps_and_reflections/lake_back.jpg)
+    ![Lake front](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/cubemaps_and_reflections/directional_front.jpg)
+
