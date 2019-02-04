@@ -17,3 +17,6 @@ The pages on this wiki describe the projects implemented in the repo's solution.
   * [Stencils and blending](https://github.com/JayDee-github/LearnOpenGL/wiki/stencil_and_blending)
   * [Post processing](https://github.com/JayDee-github/LearnOpenGL/wiki/post_processing)
   * [Cubemaps and reflections](https://github.com/JayDee-github/LearnOpenGL/wiki/cubemaps_and_reflections)
+
+* **Advanced lighting**
+  * [Blinn and gamma](https://github.com/JayDee-github/LearnOpenGL/wiki/blinn_and_gamma)
