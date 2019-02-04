@@ -9,3 +9,6 @@ The pages on this wiki describe projects implemented in the repo's solution.
 * **Lighting**
   * [Phong-lighting](https://github.com/JayDee-github/LearnOpenGL/wiki/phong_lighting)
   * [Environmental-lighting](https://github.com/JayDee-github/LearnOpenGL/wiki/environmental_lighting)
+
+* **Model loading**
+  * [Model-loading](https://github.com/JayDee-github/LearnOpenGL/wiki/model_loading)
