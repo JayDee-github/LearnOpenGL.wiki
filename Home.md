@@ -19,4 +19,4 @@ The pages on this wiki describe the projects implemented in the repo's solution.
   * [Cubemaps and reflections](https://github.com/JayDee-github/LearnOpenGL/wiki/cubemaps_and_reflections)
 
 * **Advanced lighting**
-  * [Blinn and gamma](https://github.com/JayDee-github/LearnOpenGL/wiki/blinn_and_gamma)
+  * [Blinn lighting and gamma-correction](https://github.com/JayDee-github/LearnOpenGL/wiki/blinn_and_gamma)
