@@ -42,6 +42,7 @@ The movement key-bindings follow an FPS-style scheme:
 * **Left-Shift** move down
 * **Mouse-movement** look around the world.
 
+### Rendering manipulations
 The numeric keys **1-5** are used to switch lighting and rendering modes:
 * **1** Directional lighting
 * **2** Point lighting

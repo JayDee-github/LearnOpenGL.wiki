@@ -15,3 +15,4 @@ The pages on this wiki describe the projects implemented in the repo's solution.
 
 * **Advanced OpenGL**
   * [Stencils and Blending](https://github.com/JayDee-github/LearnOpenGL/wiki/stencil_and_blending)
+  * [Post processing](https://github.com/JayDee-github/LearnOpenGL/wiki/post_processing)
