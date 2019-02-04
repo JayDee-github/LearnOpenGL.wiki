@@ -14,7 +14,7 @@ Lighting techniques are used to show the model's material qualities:
 
 2. Point lighting
 
-    ![Point lighting](https://github.com/JayDee-github/LearnOpenGL/wiki/images/lighting/environmental_lighting/two_point.jpg)
+    ![Point lighting](https://github.com/JayDee-github/LearnOpenGL/wiki/images/model-loading/two_point.jpg)
 
 ## Changes over example code
 * Lighting modes are implemented to show the material qualities of the Model.
