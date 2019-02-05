@@ -3,19 +3,19 @@ This implementation applies blinn-lighting and gamma-correction techniques.
 
 The user can switch between Blinn and Phong lighting simulations to compare differences. They can also toggle gamma-correction.
 
-Blinn lighting:
+**Blinn lighting**:
 
 ![Blinn](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/blinn_and_gamma/blinn.jpg)
 
-Phong lighting:
+**Phong lighting**:
 
 ![Phong](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/blinn_and_gamma/phong.jpg)
 
-No gamma-correction:
+**No gamma-correction**:
 
 ![No gamma](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/blinn_and_gamma/no_gamma.jpg)
 
-With gamma-correction:
+**With gamma-correction**:
 
 ![Gamma](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/blinn_and_gamma/gamma.jpg)
 

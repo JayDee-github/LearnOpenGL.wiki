@@ -2,19 +2,19 @@
 This implementation applies Lightmaps, directional-lighting, point-lighting and spot-lighting techniques.
 
 Lighting techniques are used to create four environmental lighting schemes:
-1. Balanced mode: simulates a balanced lighting environment.
+1. **Balanced mode**: simulates a balanced lighting environment.
 
     ![Balanced mode](https://github.com/JayDee-github/LearnOpenGL/wiki/images/lighting/environmental_lighting/balanced_mode.jpg)
 
-2. Night mode: simulates a night-time environment.
+2. **Night mode**: simulates a night-time environment.
 
     ![Night mode](https://github.com/JayDee-github/LearnOpenGL/wiki/images/lighting/environmental_lighting/night_mode.jpg)
 
-3. Radioactive mode: simulates a toxic/radioactive environment.
+3. **Radioactive mode**: simulates a toxic/radioactive environment.
 
     ![Radioactive mode](https://github.com/JayDee-github/LearnOpenGL/wiki/images/lighting/environmental_lighting/radioactive_mode.jpg)
 
-4. Volcano mode: simulates a volcanic environment.
+4. **Volcano mode**: simulates a volcanic environment.
 
     ![Volcanic mode](https://github.com/JayDee-github/LearnOpenGL/wiki/images/lighting/environmental_lighting/volcanic_mode.jpg)
 

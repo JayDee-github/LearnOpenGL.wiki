@@ -2,12 +2,12 @@
 This implementation loads a model to the screen with the [Assimp](http://www.assimp.org/) library. It also applies directional and point lighting techniques.
 
 Lighting techniques are used to show the model's material qualities:
-1. Directional lighting
+1. **Directional lighting**
 
     ![Directional front](https://github.com/JayDee-github/LearnOpenGL/wiki/images/model-loading/directional_front.jpg)
     ![Directional back](https://github.com/JayDee-github/LearnOpenGL/wiki/images/model-loading/directional_back.jpg)
 
-2. Point lighting
+2. **Point lighting**
 
     ![Point lighting](https://github.com/JayDee-github/LearnOpenGL/wiki/images/model-loading/two_point.jpg)
 
