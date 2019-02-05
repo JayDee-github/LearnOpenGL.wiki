@@ -1,8 +1,5 @@
 # Lightmaps and lighting techniques
-This implementation applies Lightmaps, directional-lighting, point-lighting and spot-lighting techniques as described in the following tutorials:
-* https://learnopengl.com/Lighting/Lighting-maps
-* https://learnopengl.com/Lighting/Light-casters
-* https://learnopengl.com/Lighting/Multiple-lights
+This implementation applies Lightmaps, directional-lighting, point-lighting and spot-lighting techniques.
 
 Lighting techniques are used to create four environmental lighting schemes:
 1. Balanced mode: simulates a balanced lighting environment.
@@ -20,6 +17,12 @@ Lighting techniques are used to create four environmental lighting schemes:
 4. Volcano mode: simulates a volcanic environment.
 
     ![Volcanic mode](https://github.com/JayDee-github/LearnOpenGL/wiki/images/lighting/environmental_lighting/volcanic_mode.jpg)
+
+The code follows examples outlined outlined in:
+* https://learnopengl.com/Lighting/Lighting-maps
+* https://learnopengl.com/Lighting/Light-casters
+* https://learnopengl.com/Lighting/Multiple-lights
+
 
 ## Changes over example code
 * Tweaked lighting parameters to create the night, radioactive and volcano modes.
@@ -48,8 +51,8 @@ The movement key-bindings follow an FPS-style scheme:
 * **Mouse-movement** look around the world.
 
 The numeric keys **1-4** are used to switch lighting modes:
-* **1** Balanced mode
-* **2** Night mode
-* **3** Radioactive mode
-* **4** Volcano mode
+* **1** _Balanced mode_
+* **2** _Night mode_
+* **3** _Radioactive mode_
+* **4** _Volcano mode_
 

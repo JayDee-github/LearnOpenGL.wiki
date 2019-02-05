@@ -1,11 +1,6 @@
 # Model loading
 This implementation loads a model to the screen with the [Assimp](http://www.assimp.org/) library. It also applies directional and point lighting techniques.
 
-It follows the example code outlined in the following tutorials:
-* https://learnopengl.com/Model-Loading/Assimp
-* https://learnopengl.com/Model-Loading/Mesh
-* https://learnopengl.com/Model-Loading/Model
-
 Lighting techniques are used to show the model's material qualities:
 1. Directional lighting
 
@@ -15,6 +10,11 @@ Lighting techniques are used to show the model's material qualities:
 2. Point lighting
 
     ![Point lighting](https://github.com/JayDee-github/LearnOpenGL/wiki/images/model-loading/two_point.jpg)
+
+The code follows examples outlined outlined in:
+* https://learnopengl.com/Model-Loading/Assimp
+* https://learnopengl.com/Model-Loading/Mesh
+* https://learnopengl.com/Model-Loading/Model
 
 ## Changes over example code
 * Lighting modes are implemented to show the material qualities of the Model.
@@ -44,9 +44,9 @@ The movement key-bindings follow an FPS-style scheme:
 
 ### Rendering manipulations
 The numeric keys **1-5** are used to switch lighting and rendering modes:
-* **1** Directional lighting
-* **2** Point lighting
-* **3** Mesh rendering mode
-* **4** Point rendering mode
-* **5** Fill rendering mode
+* **1** _Directional lighting_
+* **2** _Point lighting_
+* **3** _Mesh rendering mode_
+* **4** _Point rendering mode_
+* **5** _Fill rendering mode_
 

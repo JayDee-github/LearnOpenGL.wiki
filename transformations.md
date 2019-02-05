@@ -1,16 +1,16 @@
 # Transformations and spaces
 This implementation applies transformation and coordinate-system concepts to create a 3D environment.
 
+A smily face is created with boxes that rotate and change color over time.
+
+![Clown-face front](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/transformations/clown_face_whole.png)
+![Clown-face side](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/transformations/clown_face_side.png)
+![Clown-face blackened](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/transformations/clown_face_blackened.png)
+
 The code follows examples outlined in:
 * https://learnopengl.com/Getting-started/Transformations
 * https://learnopengl.com/Getting-started/Coordinate-Systems
 * https://learnopengl.com/Getting-started/Camera
-
-A smily-face is created with boxes that rotate and change color over time.
-
-![Clown-face front](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/transformations/clown_face_whole.png)
-![Clown-face side](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/transformations/clown_face_side.png)
-![Clown-face blackend](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/transformations/clown_face_blackened.png)
 
 ## Changes over example code
 * Changed the positioning of the cubes in the world to form a clown face.

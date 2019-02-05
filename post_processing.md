@@ -3,9 +3,6 @@ This implementation applies post-processing techniques.
 
 The scene is first rendered to a framebuffer as a screen-sized texture. The texture is edited with a variety of post-processing algorithms then rendered on a screen-sized quad.
 
-The code follows examples outlined in:
-* https://learnopengl.com/Advanced-OpenGL/Framebuffers
-
 The following post-processing effects are implemented:
 1. **No filter**: the original scene is draw without post-processing effects.
 
@@ -39,6 +36,9 @@ The following post-processing effects are implemented:
 
     ![Top-Sobel filter](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/post_processing/top_sobel.jpg)
 
+The code follows examples outlined in:
+* https://learnopengl.com/Advanced-OpenGL/Framebuffers
+
 ## Changes over example code
 * The ability to toggle between filters.
 * Emboss and Top-Sobel filters.
@@ -67,12 +67,12 @@ The movement key-bindings follow an FPS-style scheme:
 
 ### Rendering manipulations
 The numeric keys **1-8** are used to switch post-processing modes:
-* **1** No filter
-* **2** Inversion
-* **3** Grayscale
-* **4** Sharpen
-* **5** Blur
-* **6** Edge detection
-* **7** Emboss
-* **8** Top-Sobel
+* **1** _No filter_
+* **2** _Inversion_
+* **3** _Grayscale_
+* **4** _Sharpen_
+* **5** _Blur_
+* **6** _Edge detection_
+* **7** _Emboss_
+* **8** _Top-Sobel_
 

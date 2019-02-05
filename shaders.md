@@ -1,13 +1,15 @@
 # Vertex and Fragment Shaders
-This implementation applys basic vertex and fragment shader concepts outlined in the LearnOpenGL tutorials:
-* https://learnopengl.com/Getting-started/Creating-a-window
-* https://learnopengl.com/Getting-started/Hello-Window
-* https://learnopengl.com/Getting-started/Hello-Triangle
-* https://learnopengl.com/Getting-started/Shaders
+This implementation applies basic vertex and fragment shader concepts.
 
 A multi-color-star shape is rendered to the screen.
 
 ![Star](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/star.png)
+
+The code follows examples outlined outlined in:
+* https://learnopengl.com/Getting-started/Creating-a-window
+* https://learnopengl.com/Getting-started/Hello-Window
+* https://learnopengl.com/Getting-started/Hello-Triangle
+* https://learnopengl.com/Getting-started/Shaders
 
 ## Changes over example code
 * Added four arrow shapes of different colors.

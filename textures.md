@@ -1,10 +1,13 @@
 # Textures
-This implementation applys OpenGL texture loading/binding/shader-integration concepts outlined in the LearnOpenGL tutorial:
-* https://learnopengl.com/Getting-started/Textures
+This implementation applies OpenGL texture loading and shader-integration concepts.
 
 An abstract image is rendered from by manipulating color and texture-coordinate data sent to the shader pipeline.
 
 ![Output](https://github.com/JayDee-github/LearnOpenGL/wiki/images/getting-started/textures/output.png)
+
+The code follows examples outlined outlined in:
+
+* https://learnopengl.com/Getting-started/Textures
 
 ## Changes over example code
 * Manipulated vertex, color and texture-coordinate data to create an abstract image.

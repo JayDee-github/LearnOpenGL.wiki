@@ -46,12 +46,12 @@ The numeric keys **1-7** are used to switch rendering modes:
     ![Directional lighting rocks](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/cubemaps_and_reflections/directional_rocks.jpg)
 
 * **2** _Point lighting_: two point lights illuminate the models. An intense red light
-illuminates from the front while an equally intense blue light illuminates from the lowerback.
+illuminates from the front while an equally intense blue light illuminates from the lower back.
 
     ![Point lighting front](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/cubemaps_and_reflections/point_front.jpg)
     ![Point lighting back](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/cubemaps_and_reflections/point_back.jpg)
 
-* **3** _Wiremesh mode_
+* **3** _Wire mesh mode_
 
 * **4** _Vertex point mode_
 

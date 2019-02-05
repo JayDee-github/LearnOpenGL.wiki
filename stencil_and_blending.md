@@ -1,18 +1,18 @@
 # Stencil testing and blending
 This implementation applies stencil, depth and blending techniques.
 
-The code follows examples outlined in:
-* https://learnopengl.com/Advanced-OpenGL/Depth-testing
-* https://learnopengl.com/Advanced-OpenGL/Stencil-testing
-* https://learnopengl.com/Advanced-OpenGL/Blending
-
 Stencil testing is used to create teal outlining on box models.
 
 ![Stencil](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/stencil_and_blending/stencil.jpg)
 
-Blending and depth testing techinques are used to render transparent windows.
+Blending and depth testing techniques are used to render transparent windows.
 
 ![Blending](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_opengl/stencil_and_blending/blending.jpg)
+
+The code follows examples outlined in:
+* https://learnopengl.com/Advanced-OpenGL/Depth-testing
+* https://learnopengl.com/Advanced-OpenGL/Stencil-testing
+* https://learnopengl.com/Advanced-OpenGL/Blending
 
 ## Changes over example code
 * The stencil testing and transparency code were combined to form an implementation that
