@@ -3,7 +3,7 @@ This implementation applies shadow-mapping and post-processing techniques.
 
 Coordinate transformations, projections and vector calculations are used to simulate shadows in a basic geometric scene.
 
-![Shadows](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/shadow_mapping/shadows.jpg)
+![Shadows](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/shadow_mapping/toggle_shadow_on.jpg)
 
 Post-processing techniques are also used to create various after effects.
 
@@ -51,7 +51,7 @@ The anomalies can be removed by toggling the **2** and **3** keys detailed below
 algorithm is called shadow-acne. The bug happens because of the discrete resolution of the depth buffer.
 The bug is resolved by adding an offset to each calculation.
 
-    ![Shadow acne on](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/cubemaps_and_reflections/shadow_acne.jpg)
+    ![Shadow acne on](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/shadow_mapping/shadow_acne.jpg)
     ![Shadow acne off](https://github.com/JayDee-github/LearnOpenGL/wiki/images/advanced_lighting/shadow_mapping/toggle_shadow_on.jpg)
 
 * **3** _Toggle Depth-averaging (off by default)_: The shadow-mapping algorithm with the shadow acne fix
