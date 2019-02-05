@@ -20,3 +20,4 @@ The pages on this wiki describe the projects implemented in the repo's solution.
 
 * **Advanced lighting**
   * [Blinn lighting and gamma-correction](https://github.com/JayDee-github/LearnOpenGL/wiki/blinn_and_gamma)
+  * [Shadow mapping](https://github.com/JayDee-github/LearnOpenGL/wiki/shadow_mapping)
